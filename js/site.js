@@ -97,20 +97,6 @@
 			});
 		}, { rootMargin: '-45% 0px -50% 0px' });
 		document.querySelectorAll('main section[id]').forEach(function (s) { spy.observe(s); });
-
-		/* Scroll reveal */
-		var revealer = new IntersectionObserver(function (entries) {
-			entries.forEach(function (entry) {
-				if (entry.isIntersecting) {
-					entry.target.classList.add('visible');
-					revealer.unobserve(entry.target);
-				}
-			});
-		}, { rootMargin: '0px 0px -8% 0px' });
-		document.querySelectorAll('.section-head, .card, .gallery figure, .stats').forEach(function (el) {
-			el.classList.add('reveal');
-			revealer.observe(el);
-		});
 	}
 
 	/* ------------------------------------------------------------------
