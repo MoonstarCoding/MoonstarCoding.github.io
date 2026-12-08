@@ -23,7 +23,7 @@
 	--container: 1120px;
 	--display: "Montserrat", "Inter", system-ui, sans-serif;
 	--font: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
-	--mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+	--mono: "Fira Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
 	--ease: cubic-bezier(0.2, 0.7, 0.2, 1);
 
 	color-scheme: light;
